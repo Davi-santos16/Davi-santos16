@@ -27,7 +27,7 @@ Co-fundador de uma startup local de delivery e participante ativo de hackathons,
 
 **Linguagens**
 
-[![Skills](https://skillicons.dev/icons?i=html,css,js,ts,sql)](https://skillicons.dev)
+[![Skills](https://skillicons.dev/icons?i=html,css,js,ts,sql,php)](https://skillicons.dev)
 
 **Frameworks & Bibliotecas**
 
